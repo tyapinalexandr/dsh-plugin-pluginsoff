@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hide plugins in settings",
+    "description": "Hides the Plugins row in Settings. The Plugins page stays in the sidebar. Turning this plugin off brings the Settings row back."
+  }
+}
